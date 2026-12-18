@@ -1,0 +1,191 @@
+
+React:
+======
+		JS library
+		
+		
+		JS
+HTML-->static webpages
+CSS-->style
+		App:gmail-->www.gmail.com-->DNS
+				login  --->form-->
+				website-->webpages
+													static 		->login
+													dynamic-->home 
+JS-->brenden eich
+
+1995
+	1997-->ECMA-->specification-->rule book
+					ES
+					ES6-->ES2015   let,var,const,arrow,classes,modules,...
+=>
+->
+		welcomecomponent .js  --->import 
+	export 
+React-->JS Library-->private vehicle -->react-router,api -->axios-->....
+Angular--->framework--->routing ,api(http client)
+
+node js
+
+			JS-> traditionally executed ,inside the browser
+			NodeJS-->which allows us to execute outside the browsers(servers/dev machines)
+			React--->UI
+				
+		node js
+					node --version
+					npm		
+					
+		npm install typescript
+		npm uninstall typescript
+		
+			npm install  @angular/cli
+		npm uninstall @angular/cli
+		
+		npm install create-react-app
+		create-react-app projectname-->to create react project
+						npm start						-->
+		npm install axios
+		
+		vite
+		
+		Hapi.js-->node js framework
+		
+		npm i @hapi/hapi
+		
+		
+		require("@hapi/hapi")
+		
+		Babel--->js compiler                    html+js-->JSX
+		
+		
+					JSX-->js(browser can understand only JS)
+					
+						html
+						
+						js->ES
+							variables,dt,conditional,looping statements,class,object,array,events,date,functions....
+							var -->alphabates
+							var name=""	
+							dynamic typed PL	
+							
+								int age=23
+								var age=24    number
+										age="24"
+								if{}
+								else{}
+								while
+								form
+								array
+								function	
+										
+										function m1(){
+										....
+										...
+										...
+										}
+											m1()
+										document.write("")	
+										console.log()
+										window.alert()
+				let,const(block scope),var(global scope)						
+									
+Arrow Functions-->consice code
+	
+				=>
+
+		function totalSal(salary,bonus){
+			return salary+bonus;
+		}
+		totalSal(12000,2000)
+
+	anonymous functions /nameless functions
+
+			 totalSal=(salary,bonus)=>salary+bonus;
+		totalSal(12000,2000)
+
+...
+	spread-->expand(array,iterable)
+	rest-->collects(inside method param)
+		
+MPA
+REACT:
+===========		SPA
+		React is open source js library which used to  build USER INTERFACES
+		facebook ->META
+		META
+
+component based architecture 
+				header
+				footer
+				inbox
+				sent 
+				DOM    
+VDOM			inmemory
+
+JSX    --->js +html			
+				
+				<h1 style="color:red">welcome to india</h1>
+				<h1 className="demo">welcome to india</h1>
+				<h1 class="demo">welcome to india</h1>
+			
+			npm install create-react-app
+			creat-react-app  projectname
+
+		root-->app 
+			functional  component     --->js function    stateless component
+			class component                -->class App			state full component
+				JS function
+
+Export
+			named 
+			default
+									
+Vite:
+				node -v
+				npm -v
+				
+				npm create vite@latest
+						project 
+						package 
+						npm i
+						npm run dev
+Components:
+=============
+			1)functional  component     --->js function    stateless components  upto  16.8  
+						take simple javascript function and return 
+				
+			2)class component                -->class App			state full component
+					create a class by extending react module Component  then override render()
+
+state is the data of a particular component 			
+						employee
+								eid
+								ename
+								salary
+								
+								
+						var let const-->normal variable
+						state															
+						
+					Diffing  :Diffing in React is the comparison process used to find the exact differences between a newly generated Virtual DOM tree and the previous one.
+
+				Reconciliation 	:apply only the particular changes to real dom			
+						
+						conditional rendering 
+						
+						using bs 
+						fontawesome
+						
+				props	-->imuttable												state   -->muttable
+parent -->child																		inside the component
+		functional component 														class component
+		we can have props																we can have both state and props
+				
+						
+						
+						
+						
+						
+						
+						
+						
